@@ -1,9 +1,10 @@
 import "./App.css";
+import { Demo } from "./demo";
 
 function App() {
   return (
     <>
-      <p>useToggle</p>
+      <Demo />
     </>
   );
 }
